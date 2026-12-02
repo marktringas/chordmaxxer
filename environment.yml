@@ -1,0 +1,10 @@
+name: chords
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - ipykernel
+  - pandas
+  - keras
+  - tensorflow
+prefix: /opt/anaconda3/envs/chords
