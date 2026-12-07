@@ -11,7 +11,7 @@ This repository was made to train a neural network to recognize the 8 open chord
 All blog figures are generated in model.ipynb
 
 ## Accuracy and Loss Graphs
-![AccAndLoss](/main/cnn_4_graphs.png)
+![AccAndLoss](/figures/accuracy_loss.png)
 
     fig, axes = plt.subplots(1, 2, figsize=(12, 5))
 
@@ -35,7 +35,7 @@ All blog figures are generated in model.ipynb
     plt.show()
 
 ## Confusion Matrix
-![Conf](/main/cnn_4_conf.png)
+![Conf](/figures/confusion_mtrx.png)
 
     plt.figure(figsize=(12, 12))
     plt.imshow(conf_matrix, interpolation='nearest', cmap=plt.cm.Blues)
