@@ -1,6 +1,6 @@
 # Chordmaxxer
 
-This repository was made to train a neural network to recognize the 8 open chord on guitar. The current model found in src has a 98% accuracy. If you wish to retrain the model yourself you can follow these steps:
+This repository was made to train a neural network to recognize the 8 open chord on guitar. If you wish to retrain the model yourself you can follow these steps:
 
 1. Generate Images - Run the code from top to bottom in wav-to-spectrogram.ipynb
 
